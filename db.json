@@ -1,0 +1,17 @@
+{
+    "perfil": {
+        "nome": "Nicolas",
+        "idade": 15
+    
+    },
+    "endereco": {
+    "rua": "Rua Euclides de Andrade",
+    "bairro": "Bateias",
+    "cep": "83648-000"
+    },
+    "escolaridade": {
+    "escola": "Ceopa",
+    "curso": "DS",
+    "conclusao": "2026"
+    }
+}
